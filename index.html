@@ -1,0 +1,62 @@
+<html>
+
+<head>
+
+</head>
+
+<body>
+<h1><u><b>FORMS</b></u></h1>
+Html forms are used to get input from the user to the web application .This input are processed by the business logic of the web app and maybe stored in the database.
+<p>
+<task>Create a list of all the components of html forms(use definition list so that you can capture the parts name and its purpose as well as its attributes. Create a well design form to capture the following data set: First and Last Name ,Date of birth ,Gender which can only be male or female ,opinion on the phrase"Obuntu",Button to clear enter data and to submit or cancel.</p>
+
+<h1>HTML Form Components</h1>
+<dl>
+    <dt>&lt;form&gt;</dt>
+    <dd>Container for all form elements. Attributes: action, method, enctype, name, target</dd>
+    <dt>&lt;input&gt;</dt>
+    <dd>Collects user data. Changes based on type. Attributes: type, name, id, value, placeholder, required, disabled, readonly, checked</dd>
+    <dt>&lt;label&gt;</dt>
+    <dd>Names a form control. Clicking it focuses the input. Attributes: for, form</dd>
+    <dt>&lt;textarea&gt;</dt>
+    <dd>Multi-line text input for longer responses. Attributes: name, id, rows, cols, placeholder, required, maxlength</dd>
+    <dt>&lt;select&gt;</dt>
+    <dd>Dropdown menu for choosing from a list. Attributes: name, id, multiple, size, required, disabled</dd>
+    <dt>&lt;option&gt;</dt>
+    <dd>A single choice inside a select dropdown. Attributes: value, selected, disabled</dd>
+    <dt>&lt;button&gt;</dt>
+    <dd>Clickable button to submit, reset or trigger actions. Attributes: type, name, value, disabled</dd>
+</dl>
+<form>
+<h2>User Information Form</h2>
+ <label for="firstName">First Name</label><br/>
+    <input type="text" id="firstName" name="firstName" placeholder="Enter first name" required/><br/><br/>
+
+    <label for="lastName">Last Name</label><br/>
+    <input type="text" id="lastName" name="lastName" placeholder="Enter last name" required/><br/><br/>
+
+    <label for="dob">Date of Birth</label><br/>
+    <input type="date" id="dob" name="dob" required/><br/><br/>
+
+    <label>Gender</label><br/>
+    <input type="radio" id="male" name="gender" value="male" required/>
+    <label for="male">Male</label>
+    &nbsp;&nbsp;
+    <input type="radio" id="female" name="gender" value="female"/>
+    <label for="female">Female</label><br/><br/>
+
+    <label for="opinion">Your Opinion on "Ubuntu"</label><br/>
+    <textarea id="opinion" name="opinion" rows="5" cols="40" placeholder="Share your thoughts on Ubuntu..." required></textarea><br/><br/>
+
+    <button type="reset">Clear</button>
+    <button type="submit">Submit</button>
+    <button type="button">Cancel</button>
+
+  </form>
+</body>
+
+<footer>
+
+</footer>
+
+</html>
